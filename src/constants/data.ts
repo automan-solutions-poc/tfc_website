@@ -1,4 +1,9 @@
 import { Service, Client, PortfolioItem } from '../types';
+import hcgLogo from '../assests/hcg-manavata-cancer-center.png';
+import kimsLogo from '../assests/kims_manavata_hospital_cover.jpg';
+import ashokaLogo from '../assests/ashoka-medicover-hospital.png';
+import kkWaghLogo from '../assests/kk-wagh-colleges.png';
+
 
 export const SERVICES: Service[] = [
   {
@@ -50,15 +55,12 @@ export const SERVICES: Service[] = [
 ];
 
 export const CLIENTS: Client[] = [
-  { name: "HCG Manavata", category: "Healthcare", logo: "https://picsum.photos/seed/hcg/200/100" },
-  { name: "KIMS Manavata", category: "Healthcare", logo: "https://picsum.photos/seed/kims/200/100" },
-  { name: "Shree Sai Baba Multispecialty", category: "Healthcare", logo: "https://picsum.photos/seed/sai/200/100" },
-  { name: "Ashoka Medicover", category: "Healthcare", logo: "https://picsum.photos/seed/ashoka/200/100" },
-  { name: "KK Wagh Colleges", category: "Education", logo: "https://picsum.photos/seed/kkwagh/200/100" },
-  { name: "Kohinoor International School", category: "Education", logo: "https://picsum.photos/seed/kohinoor/200/100" },
-  { name: "TEDx Ashoka", category: "Education", logo: "https://picsum.photos/seed/tedx/200/100" },
-  { name: "Indian Railways", category: "Govt & Defence", logo: "https://picsum.photos/seed/rail/200/100" },
-  { name: "Indian Army", category: "Govt & Defence", logo: "https://picsum.photos/seed/army/200/100" },
+  { name: "HCG Manavata", category: "Healthcare", logo: hcgLogo },
+  { name: "KIMS Manavata", category: "Healthcare", logo: kimsLogo },
+  // { name: "Shree Sai Baba Multispecialty", category: "Healthcare", logo: "https://picsum.photos/seed/sai/200/100" },
+  { name: "Ashoka Medicover", category: "Healthcare", logo: ashokaLogo },
+  { name: "KK Wagh Colleges", category: "Education", logo: kkWaghLogo },
+
 ];
 
 export const PORTFOLIO_ITEMS: PortfolioItem[] = [

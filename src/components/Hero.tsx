@@ -25,10 +25,10 @@ export default function Hero() {
           animate={{ opacity: 1, x: 0 }}
           transition={{ duration: 1.2, ease: [0.22, 1, 0.36, 1] }}
         >
-          <div className="mb-6 md:mb-8 flex items-center gap-4">
+          {/* <div className="mb-6 md:mb-8 flex items-center gap-4">
             <div className="w-8 md:w-12 h-px bg-gold" />
             <span className="hollywood-title !text-[8px] md:!text-[10px] !tracking-[0.5em] md:!tracking-[1em] text-gold/80">A SHUBHAM BHAGAT FILM</span>
-          </div>
+          </div> */}
 
           <h1 className="text-5xl md:text-7xl lg:text-[10rem] font-hollywood leading-[0.9] md:leading-[0.8] mb-8 md:mb-12 tracking-tight md:tracking-[-0.05em] text-white drop-shadow-[0_0_30px_rgba(255,255,255,0.1)]">
             THE <br />

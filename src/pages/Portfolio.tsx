@@ -1,3 +1,4 @@
+/* Gallery Page (Commented Out)
 import { ArrowUpRight } from 'lucide-react';
 import { SectionTitle, GlassCard } from '../components/UI';
 import PortfolioGrid from '../components/PortfolioGrid';
@@ -38,4 +39,5 @@ export default function Portfolio() {
     </div>
   );
 }
+*/
 

@@ -1,5 +1,4 @@
-import { motion } from 'motion/react';
-import { ChevronRight, Palette, Mic, Video, Camera, Megaphone, Calendar, LucideIcon, PlayCircle } from 'lucide-react';
+import { Palette, Mic, Video, Camera, Megaphone, Calendar, LucideIcon, PlayCircle } from 'lucide-react';
 import { Service } from '../types';
 import { GlassCard } from './UI';
 
@@ -39,40 +38,15 @@ export default function ServiceCard({ service, index }: ServiceCardProps) {
         <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
           <PlayCircle className="text-gold w-10 h-10 md:w-12 md:h-12" />
         </div>
-      </div>
 
-      <div className="p-6 md:p-8">
-        <div className="flex items-center gap-3 md:gap-4 mb-4 md:mb-6">
-          <div className="w-10 h-10 md:w-12 md:h-12 rounded-full bg-gold/10 flex items-center justify-center border border-gold/20">
-            <Icon className="text-gold w-5 h-5 md:w-6 md:h-6" />
+        <div className="absolute bottom-0 left-0 right-0 p-4 md:p-6">
+          <div className="flex items-center gap-3">
+            <div className="w-8 h-8 md:w-10 md:h-10 rounded-full bg-gold/10 flex items-center justify-center border border-gold/20 shrink-0">
+              <Icon className="text-gold w-4 h-4 md:w-5 md:h-5" />
+            </div>
+            <h3 className="hollywood-title !text-sm md:!text-base !tracking-[0.2em]">{service.title}</h3>
           </div>
-          <h3 className="hollywood-title !text-base md:!text-lg !tracking-[0.2em]">{service.title}</h3>
         </div>
-        
-        {service.items.length > 0 && (
-          <ul className="space-y-2 md:space-y-3 text-white/50 mb-4 md:mb-6">
-            {service.items.map((item, idx) => (
-              <li key={idx} className="flex items-start gap-2 md:gap-3 text-[10px] md:text-xs uppercase tracking-widest leading-relaxed">
-                <ChevronRight className="text-gold shrink-0 mt-0.5 w-3 h-3 md:w-3.5 md:h-3.5" /> {item}
-              </li>
-            ))}
-          </ul>
-        )}
-
-        {service.subsections && (
-          <div className="grid grid-cols-2 gap-4 md:gap-6 mt-4 md:mt-6 pt-4 md:pt-6 border-t border-white/5">
-            {service.subsections.map((sub, idx) => (
-              <div key={idx}>
-                <h4 className="cinematic-text !text-[6px] md:!text-[7px] mb-2 md:mb-3">{sub.title}</h4>
-                <ul className="text-[8px] md:text-[9px] space-y-1 md:space-y-2 text-white/30 uppercase tracking-tighter">
-                  {sub.items.map((item, sIdx) => (
-                    <li key={sIdx} className="hover:text-gold transition-colors cursor-default">• {item}</li>
-                  ))}
-                </ul>
-              </div>
-            ))}
-          </div>
-        )}
       </div>
     </GlassCard>
   );

@@ -1,6 +1,7 @@
-import { Camera, Instagram, Video, Monitor, Mail, Phone, MapPin, ArrowUpRight } from 'lucide-react';
+import { Instagram, Video, Monitor, Mail, Phone, MapPin, ArrowUpRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { CONTACT_INFO } from '../constants/data';
+import logoSrc from '../assests/The-Filming-Co.- Main-Final WITBCK.png';
 
 export default function Footer() {
   return (
@@ -13,13 +14,8 @@ export default function Footer() {
           {/* Brand Column */}
           <div className="space-y-8">
             <Link to="/" className="flex items-center gap-3 group">
-              <div className="w-12 h-12 bg-gold rounded-full flex items-center justify-center shadow-[0_0_20px_rgba(197,160,89,0.3)] group-hover:scale-110 transition-transform">
-                <Camera className="text-black" size={24} />
-              </div>
-              <div className="flex flex-col">
-                <span className="text-xl font-serif font-bold tracking-tighter leading-none">TFC</span>
-                <span className="cinematic-text !text-[8px]">The Filming Co.</span>
-              </div>
+              <img src={logoSrc} alt="The Filming Co." className="h-24 md:h-32 w-auto object-contain" />
+              <span className="text-2xl font-serif font-bold tracking-tighter text-white">TFC</span>
             </Link>
             <p className="text-white/40 text-xs uppercase tracking-[0.2em] leading-loose">
               Nashik's premier media house specializing in cinematic storytelling, high-end video production, and strategic brand marketing.
@@ -49,7 +45,7 @@ export default function Footer() {
             <ul className="space-y-4">
               {[
                 { name: 'Feature Presentation', path: '/' },
-                { name: 'Client Gallery', path: '/portfolio' },
+                // { name: 'Client Gallery', path: '/portfolio' },
                 { name: 'Box Office (Contact)', path: '/contact' },
                 { name: 'Behind The Scenes', path: '/#about' }
               ].map((link) => (

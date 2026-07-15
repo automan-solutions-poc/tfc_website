@@ -1,7 +1,8 @@
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
-import { Camera, Menu, X } from 'lucide-react';
+import { Menu, X } from 'lucide-react';
 import { Link, useLocation } from 'react-router-dom';
+import logoSrc from '../assests/The-Filming-Co.- Main-Final WITBCK.png';
 
 export default function Navbar() {
   const location = useLocation();
@@ -9,20 +10,15 @@ export default function Navbar() {
 
   const navLinks = [
     { name: 'Feature', path: '/' },
-    { name: 'Gallery', path: '/portfolio' },
+    // { name: 'Gallery', path: '/portfolio' },
     { name: 'Tickets', path: '/contact' }
   ];
 
   return (
     <nav className="fixed top-6 md:top-12 w-full z-50 px-4 md:px-12 flex justify-between items-center pointer-events-none">
       <Link to="/" className="flex items-center gap-3 pointer-events-auto group">
-        <div className="w-10 h-10 md:w-12 md:h-12 bg-gold rounded-full flex items-center justify-center shadow-[0_0_20px_rgba(197,160,89,0.4)] group-hover:scale-110 transition-transform">
-          <Camera className="text-black" size={20} />
-        </div>
-        <div className="flex flex-col">
-          <span className="text-lg md:text-xl font-serif font-bold tracking-tighter leading-none">TFC</span>
-          <span className="cinematic-text !text-[6px] md:!text-[8px]">Est. Nashik</span>
-        </div>
+        <img src={logoSrc} alt="The Filming Co." className="h-20 md:h-28 w-auto object-contain" />
+        <span className="text-xl md:text-2xl font-serif font-bold tracking-tighter text-white">TFC</span>
       </Link>
 
       {/* Desktop Menu */}

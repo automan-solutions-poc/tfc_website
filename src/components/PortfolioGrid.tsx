@@ -1,3 +1,4 @@
+/* PortfolioGrid (Commented Out)
 import { motion } from 'motion/react';
 import { ArrowUpRight } from 'lucide-react';
 import { PORTFOLIO_ITEMS } from '../constants/data';
@@ -34,4 +35,5 @@ export default function PortfolioGrid() {
     </div>
   );
 }
+*/
 

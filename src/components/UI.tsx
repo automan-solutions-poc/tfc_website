@@ -30,7 +30,7 @@ export const GlassCard = ({ children, className = "" }: { children: React.ReactN
     initial={{ opacity: 0, y: 20 }}
     whileInView={{ opacity: 1, y: 0 }}
     viewport={{ once: true }}
-    className={`glass-noir p-8 rounded-sm relative overflow-hidden group transition-all duration-500 ${className}`}
+    className={`glass-noir p-8 rounded-sm relative overflow-hidden group transition-all duration-300 ${className}`}
   >
     <div className="absolute top-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-white/20 to-transparent" />
     <div className="absolute bottom-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-white/5 to-transparent" />

@@ -1,14 +1,27 @@
-import { Palette, Mic, Video, Camera, Megaphone, Calendar, LucideIcon, PlayCircle } from 'lucide-react';
+import { 
+  Palette, Video, Camera, 
+  FileText, TrendingUp, Share2, BarChart, Star, 
+  Globe, Newspaper, UserPlus, Package, User, MapPin, 
+  LucideIcon, PlayCircle 
+} from 'lucide-react';
 import { Service } from '../types';
 import { GlassCard } from './UI';
 
 const ICON_MAP: Record<string, LucideIcon> = {
   Palette,
-  Mic,
   Video,
   Camera,
-  Megaphone,
-  Calendar
+  FileText,
+  TrendingUp,
+  Share2,
+  BarChart,
+  Star,
+  Globe,
+  Newspaper,
+  UserPlus,
+  Package,
+  User,
+  MapPin
 };
 
 interface ServiceCardProps {
@@ -25,7 +38,7 @@ export default function ServiceCard({ service, index }: ServiceCardProps) {
         <img 
           src={`https://picsum.photos/seed/service${index}/800/450`} 
           alt={service.title} 
-          className="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-110 transition-all duration-700 opacity-40 group-hover:opacity-100"
+          className="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-110 transition-all duration-300 opacity-40 group-hover:opacity-100"
           referrerPolicy="no-referrer"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent" />

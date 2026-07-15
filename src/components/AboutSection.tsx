@@ -17,7 +17,7 @@ export default function AboutSection() {
           <img 
             src="https://picsum.photos/seed/bts/800/1000" 
             alt="Behind the Scenes" 
-            className="object-cover w-full h-full grayscale hover:grayscale-0 transition-all duration-1000 opacity-60 hover:opacity-100"
+            className="object-cover w-full h-full grayscale hover:grayscale-0 transition-all duration-300 opacity-60 hover:opacity-100"
             referrerPolicy="no-referrer"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent" />
@@ -37,7 +37,7 @@ export default function AboutSection() {
               <Clapperboard className="text-gold w-5 h-5 md:w-6 md:h-6" />
               <span className="hollywood-title !text-lg">THE CREW</span>
             </div>
-            <p className="text-white/60 max-w-xs uppercase tracking-widest text-[8px] md:text-[10px] leading-loose">
+            <p className="text-white/80 max-w-xs uppercase tracking-widest text-[8px] md:text-[10px] leading-loose">
               A dedicated team of 5-6 professionals including Cinematographers, Editors, and Designers.
             </p>
           </div>
@@ -58,7 +58,7 @@ export default function AboutSection() {
                 </div>
                 <div>
                   <h4 className="hollywood-title !text-xs md:!text-sm mb-1 md:mb-2">Our Mission</h4>
-                  <p className="text-white/40 text-[10px] md:text-xs uppercase tracking-widest leading-relaxed">To produce high-quality content and smart marketing strategies that help brands build strong, lasting impressions.</p>
+                  <p className="text-white/70 text-[10px] md:text-xs uppercase tracking-widest leading-relaxed">To produce high-quality content and smart marketing strategies that help brands build strong, lasting impressions.</p>
                 </div>
               </div>
 
@@ -68,7 +68,7 @@ export default function AboutSection() {
                 </div>
                 <div>
                   <h4 className="hollywood-title !text-xs md:!text-sm mb-1 md:mb-2">The Director</h4>
-                  <p className="text-white/40 text-[10px] md:text-xs uppercase tracking-widest leading-relaxed">Led by CEO Mr. Shubham Bhagat, our vision is to redefine the visual landscape of Nashik and beyond.</p>
+                  <p className="text-white/70 text-[10px] md:text-xs uppercase tracking-widest leading-relaxed">Led by CEO Mr. Shubham Bhagat, our vision is to redefine the visual landscape of Nashik and beyond.</p>
                 </div>
               </div>
             </div>

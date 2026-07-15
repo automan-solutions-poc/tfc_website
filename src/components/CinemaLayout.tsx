@@ -1,24 +1,22 @@
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
-import { useLocation } from 'react-router-dom';
 import { Camera } from 'lucide-react';
 
 export default function CinemaLayout({ children }: { children: React.ReactNode }) {
   const [loadingStage, setLoadingStage] = useState<'countdown' | 'logo' | 'complete'>('countdown');
   const [count, setCount] = useState(5);
-  const location = useLocation();
 
   useEffect(() => {
     if (loadingStage === 'countdown') {
       if (count > 0) {
-        const timer = setTimeout(() => setCount(prev => prev - 1), 1000);
+        const timer = setTimeout(() => setCount(prev => prev - 1), 600);
         return () => clearTimeout(timer);
       } else {
-        const timer = setTimeout(() => setLoadingStage('logo'), 500);
+        const timer = setTimeout(() => setLoadingStage('logo'), 300);
         return () => clearTimeout(timer);
       }
     } else if (loadingStage === 'logo') {
-      const timer = setTimeout(() => setLoadingStage('complete'), 2500);
+      const timer = setTimeout(() => setLoadingStage('complete'), 1200);
       return () => clearTimeout(timer);
     }
   }, [count, loadingStage]);
@@ -53,7 +51,7 @@ export default function CinemaLayout({ children }: { children: React.ReactNode }
             <motion.div
               initial={{ scale: 0.8, opacity: 0 }}
               animate={{ scale: 1, opacity: 1 }}
-              transition={{ duration: 1, ease: [0.22, 1, 0.36, 1] }}
+                transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
               className="text-center relative z-[60] px-6"
             >
               {/* The Countdown Reel */}
@@ -64,18 +62,18 @@ export default function CinemaLayout({ children }: { children: React.ReactNode }
                     initial={{ opacity: 0, scale: 0.8 }}
                     animate={{ opacity: 1, scale: 1 }}
                     exit={{ opacity: 0, scale: 1.5, filter: "blur(20px)" }}
-                    transition={{ duration: 0.8 }}
+                    transition={{ duration: 0.4 }}
                     className="mb-16 relative flex items-center justify-center"
                   >
                     {/* Outer Spinning Reels */}
                     <motion.div
                       animate={{ rotate: 360 }}
-                      transition={{ duration: 8, repeat: Infinity, ease: "linear" }}
+                      transition={{ duration: 5, repeat: Infinity, ease: "linear" }}
                       className="absolute w-40 h-40 md:w-56 md:h-56 border border-gold/10 rounded-full"
                     />
                     <motion.div
                       animate={{ rotate: -360 }}
-                      transition={{ duration: 12, repeat: Infinity, ease: "linear" }}
+                      transition={{ duration: 7, repeat: Infinity, ease: "linear" }}
                       className="absolute w-36 h-36 md:w-48 md:h-48 border border-gold/20 rounded-full"
                     />
                     
@@ -106,7 +104,7 @@ export default function CinemaLayout({ children }: { children: React.ReactNode }
                     key="logo-reveal"
                     initial={{ opacity: 0, y: 20, filter: "blur(10px)" }}
                     animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
-                    transition={{ duration: 1, ease: "easeOut" }}
+                    transition={{ duration: 0.5, ease: "easeOut" }}
                     className="mb-16"
                   >
                     <div className="flex flex-col items-center">
@@ -130,7 +128,7 @@ export default function CinemaLayout({ children }: { children: React.ReactNode }
               <motion.div
                 initial={{ opacity: 0 }}
                 animate={{ opacity: 1 }}
-                transition={{ delay: 0.5 }}
+                transition={{ delay: 0.2 }}
                 className="flex flex-col items-center"
               >
                 <div className="flex items-center gap-4 md:gap-8 mb-8">
@@ -144,7 +142,7 @@ export default function CinemaLayout({ children }: { children: React.ReactNode }
                   <motion.div
                     initial={{ width: "0%" }}
                     animate={{ width: "100%" }}
-                    transition={{ duration: 8, ease: "linear" }}
+                    transition={{ duration: 4, ease: "linear" }}
                     className="h-full bg-gold shadow-[0_0_10px_#C5A059]"
                   />
                 </div>
@@ -164,7 +162,7 @@ export default function CinemaLayout({ children }: { children: React.ReactNode }
               initial={{ scaleY: 0 }}
               animate={{ scaleY: 0 }}
               exit={{ scaleY: 1 }}
-              transition={{ duration: 0.8, ease: [0.87, 0, 0.13, 1] }}
+              transition={{ duration: 0.5, ease: [0.87, 0, 0.13, 1] }}
               className="absolute inset-0 bg-charcoal origin-top z-50 pointer-events-none"
             />
           </motion.div>
@@ -183,18 +181,7 @@ export default function CinemaLayout({ children }: { children: React.ReactNode }
         <div className="lens-flare top-[15%] -left-[15%] opacity-20 md:opacity-30" />
         <div className="lens-flare bottom-[25%] -right-[15%] opacity-20 md:opacity-30 rotate-[165deg]" />
 
-        {/* Scene Transition Wrapper */}
-        <AnimatePresence mode="wait">
-          <motion.div
-            key={location.pathname}
-            initial={{ opacity: 0, scale: 1.02, filter: "blur(10px)" }}
-            animate={{ opacity: isLoaded ? 1 : 0, scale: 1, filter: "blur(0px)" }}
-            exit={{ opacity: 0, scale: 0.98, filter: "blur(10px)" }}
-            transition={{ duration: 1, ease: [0.22, 1, 0.36, 1] }}
-          >
-            {children}
-          </motion.div>
-        </AnimatePresence>
+        {children}
       </div>
     </>
   );

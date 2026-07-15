@@ -7,50 +7,88 @@ import kkWaghLogo from '../assests/kk-wagh-colleges.png';
 
 export const SERVICES: Service[] = [
   {
-    id: 'branding',
-    title: 'Branding',
+    id: 'brand-development',
+    title: 'Brand Development',
     icon: 'Palette',
-    items: ['Logo design/improvisation', 'Slogan and tagline generation', 'Color palette finalization']
+    items: []
   },
   {
-    id: 'audio',
-    title: 'Audio Production',
-    icon: 'Mic',
-    items: ['Theme songs (composition, lyrics, mix-master)', 'Radio jingles', 'Studio production']
+    id: 'content-strategy',
+    title: 'Content Strategy',
+    icon: 'FileText',
+    items: []
   },
   {
-    id: 'video',
-    title: 'Video Production',
-    icon: 'Video',
-    items: ['Walk-through videos', 'Documentaries', 'Introductory videos', 'Monthly social media packages (Reels/Shorts)']
+    id: 'content-marketing',
+    title: 'Content Marketing',
+    icon: 'TrendingUp',
+    items: []
+  },
+  {
+    id: 'social-media',
+    title: 'Social Media Management',
+    icon: 'Share2',
+    items: []
+  },
+  {
+    id: 'performance-marketing',
+    title: 'Performance Marketing',
+    icon: 'BarChart',
+    items: []
+  },
+  {
+    id: 'influencer-marketing',
+    title: 'Influencer Marketing',
+    icon: 'Star',
+    items: []
   },
   {
     id: 'photography',
     title: 'Photography',
     icon: 'Camera',
-    items: ['Branding photoshoots for infrastructure', 'Event coverage', 'Administrative staff portraits']
+    items: []
   },
   {
-    id: 'marketing',
-    title: 'Marketing',
-    icon: 'Megaphone',
-    items: [],
-    subsections: [
-      {
-        title: 'Online',
-        items: ['SEO', 'PPC', 'Social Media Management', 'Sponsored Ads', 'Website Development']
-      },
-      {
-        title: 'Offline',
-        items: ['Hoardings', 'Pole Kiosks', 'LED Walls', 'Vehicle Marketing']
-      }
-    ]
+    id: 'video-production',
+    title: 'Video Production',
+    icon: 'Video',
+    items: []
   },
   {
-    id: 'events',
-    title: 'Event Management',
-    icon: 'Calendar',
-    items: ['Educational campaigns', 'Summer camps', 'Carnivals', 'Corporate meetings']
+    id: 'website-development',
+    title: 'Website Development',
+    icon: 'Globe',
+    items: []
+  },
+  {
+    id: 'pr',
+    title: 'Public Relations (PR)',
+    icon: 'Newspaper',
+    items: []
+  },
+  {
+    id: 'lead-generation',
+    title: 'Lead Generation',
+    icon: 'UserPlus',
+    items: []
+  },
+  {
+    id: 'product-marketing',
+    title: 'Product Marketing',
+    icon: 'Package',
+    items: []
+  },
+  {
+    id: 'personal-branding',
+    title: 'Personal Branding',
+    icon: 'User',
+    items: []
+  },
+  {
+    id: 'offline-marketing',
+    title: 'Offline Marketing',
+    icon: 'MapPin',
+    items: []
   }
 ];
 

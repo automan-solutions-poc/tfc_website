@@ -17,7 +17,7 @@ export default function Footer() {
               <img src={logoSrc} alt="The Filming Co." className="h-24 md:h-32 w-auto object-contain" />
               <span className="text-2xl font-serif font-bold tracking-tighter text-white">TFC</span>
             </Link>
-            <p className="text-white/40 text-xs uppercase tracking-[0.2em] leading-loose">
+            <p className="text-white/70 text-xs uppercase tracking-[0.2em] leading-loose">
               Nashik's premier media house specializing in cinematic storytelling, high-end video production, and strategic brand marketing.
             </p>
             <div className="flex gap-4">
@@ -50,7 +50,7 @@ export default function Footer() {
                 { name: 'Behind The Scenes', path: '/#about' }
               ].map((link) => (
                 <li key={link.name}>
-                  <Link to={link.path} className="text-white/50 hover:text-gold transition-colors text-xs uppercase tracking-widest flex items-center gap-2 group">
+                  <Link to={link.path} className="text-white/80 hover:text-gold transition-colors text-xs uppercase tracking-widest flex items-center gap-2 group">
                     <ArrowUpRight size={12} className="opacity-0 group-hover:opacity-100 transition-all -translate-x-2 group-hover:translate-x-0" />
                     {link.name}
                   </Link>
@@ -65,19 +65,19 @@ export default function Footer() {
             <ul className="space-y-6">
               <li className="flex gap-4 items-start">
                 <MapPin size={16} className="text-gold shrink-0" />
-                <span className="text-white/50 text-[10px] uppercase tracking-widest leading-relaxed">
+                <span className="text-white/80 text-[10px] uppercase tracking-widest leading-relaxed">
                   {CONTACT_INFO.address}
                 </span>
               </li>
               <li className="flex gap-4 items-center">
                 <Phone size={16} className="text-gold shrink-0" />
-                <span className="text-white/50 text-[10px] uppercase tracking-widest">
+                <span className="text-white/80 text-[10px] uppercase tracking-widest">
                   {CONTACT_INFO.phones[0]}
                 </span>
               </li>
               <li className="flex gap-4 items-center">
                 <Mail size={16} className="text-gold shrink-0" />
-                <span className="text-white/50 text-[10px] uppercase tracking-widest">
+                <span className="text-white/80 text-[10px] uppercase tracking-widest">
                   {CONTACT_INFO.email}
                 </span>
               </li>
@@ -85,9 +85,9 @@ export default function Footer() {
           </div>
 
           {/* Newsletter/CTA Column */}
-          <div className="glass-noir p-8 rounded-sm border-gold/10">
+          {/* <div className="glass-noir p-8 rounded-sm border-gold/10">
             <h4 className="cinematic-text mb-4">Join The Premiere</h4>
-            <p className="text-white/40 text-[10px] uppercase tracking-widest mb-6 leading-relaxed">
+            <p className="text-white/70 text-[10px] uppercase tracking-widest mb-6 leading-relaxed">
               Subscribe to get notified about our latest productions and marketing insights.
             </p>
             <div className="relative">
@@ -100,7 +100,7 @@ export default function Footer() {
                 <ArrowUpRight size={18} />
               </button>
             </div>
-          </div>
+          </div> */}
         </div>
 
         {/* End Credits Style Bottom */}
@@ -111,7 +111,7 @@ export default function Footer() {
             <span className="cinematic-text !text-[7px]">Shot on 8K</span>
           </div>
           
-          <p className="text-white/20 text-[8px] uppercase tracking-[0.4em]">
+          <p className="text-white/50 text-[8px] uppercase tracking-[0.4em]">
             © {new Date().getFullYear()} THE FILMING COMPANY • ALL RIGHTS RESERVED • CINEMATIC EXPERIENCE
           </p>
         </div>
